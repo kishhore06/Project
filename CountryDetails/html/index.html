@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country Details</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <h2>Country</h2>
+
+    <div class="country">
+        <div class="search-container">
+            <input type="text" id="search-input"
+                placeholder="Search...."
+                oninput="search()">
+        </div>
+        <div class="card"></div>
+        <div id="countryModal" class="modal">
+            <div class="modal-content">
+                <img id="modal-flag" />
+                <h2 id="modal-name"></h2>
+                <h2 id="modal-capital"></h2>
+                <h2 id="modal-weather"></h2>
+                <h2 id="modal-temp"></h2>
+                <button class="close" onclick="closeModal()">Close</button>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="pagination" id="pagination">
+        <a href="#" id="prev">Previous</a>
+        <a href="#" class="page-link" data-page="1">1</a>
+        <a href="#" class="page-link" data-page="2">2</a>
+        <a href="#" class="page-link" data-page="3">3</a>
+        <a href="#" class="page-link" data-page="4">4</a>
+        <a href="#" class="page-link" data-page="5">5</a>
+        <a href="#" class="page-link" data-page="6">6</a>
+        <a href="#" class="page-link" data-page="7">7</a>
+        <a href="#" class="page-link" data-page="8">8</a>
+        <a href="#" class="page-link" data-page="9">9</a>
+        <a href="#" class="page-link" data-page="10">10</a>
+        <a href="#" class="page-link" data-page="11">11</a>
+        <a href="#" class="page-link" data-page="12">12</a>
+        <a href="#" class="page-link" data-page="13">13</a>
+        <a href="#" class="page-link" data-page="14">14</a>
+        <a href="#" class="page-link" data-page="15">15</a>
+        <a href="#" class="page-link" data-page="16">16</a>
+        <a href="#" id="next">Next</a>
+        <p id="page-numbers"></p>
+    </div>
+
+    <script src="../js/script.js"></script>
+
+</body>
+</html>
